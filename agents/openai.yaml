@@ -1,0 +1,4 @@
+interface:
+  display_name: "Global Knowledge"
+  short_description: "Prioritize persistent cross-project references before answering."
+  default_prompt: "Read the full references directory, prioritize the stored knowledge base, and then answer or update the knowledge as needed."
